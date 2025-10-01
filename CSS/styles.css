@@ -1,0 +1,38 @@
+header{
+    color: #65df19;
+}
+p {
+    font-style: italic;
+}
+.titulo {
+    color: #ed0505;
+    font-size: 24px;
+    text-align: center;
+}
+#caja {
+    background-color: rgb(236, 240, 30);
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
+#elemento_unico {
+    color: #3a1be6;
+    font-style: bold;
+    border: 3px solid red;
+}
+#boton {
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    padding: 15px;
+}
+.borde_y_fondo {
+    background-color: grey;
+    border: 2px solid black;
+}
+.esquinas_redondeadas {
+    border-radius: 15px;
+}
+.sombra {
+    box-shadow: 5px 5px 10 px grey;
+}
